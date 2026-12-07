@@ -1,0 +1,8 @@
+Hazard ID,Goal ID,SIF,Integrity disposition,Valid requirements
+HAZ-001,SG-001,SIF-001,Conditional SIL 2,13
+HAZ-002,SG-001,SIF-001,Conditional SIL 2,13
+HAZ-001,SG-002,SIF-001,Within SIF-001 integrity target,16
+HAZ-002,SG-002,SIF-001,Within SIF-001 integrity target,16
+HAZ-003,SG-003,No SIF allocated,Separate assessment needed,1
+HAZ-005,SG-003,No SIF allocated,Separate assessment needed,1
+HAZ-004,SG-004,No SIF allocated,Separate assessment needed,1

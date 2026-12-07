@@ -1,0 +1,25 @@
+PFDavg and PFH | conditional component screen,,,,,,,,
+"PFD is dimensionless. PFH is per hour; not a PFD/time conversion. Core subtotal includes one HH chain, both required output paths, and no restart credit.",,,,,,,,
+,,,,,,,,
+Element,Design ID,Boundary,PFD data ID,PFH data ID,Source conditions / applicability,PFDavg,PFH (/h),Method / status
+HH switch,HW-001,Core screening,CD-008,CD-009,"T1 1 y, PTC 90%, LT10 y, MTTR24 h",0.0003,3.5e-8,Published; source conditions retained
+Safe analog acquisition,HW-003,Core screening,CD-015,CD-014,772160 one applicable row; TM20 y; module/channel scope open,0.0000199,2.32e-10,Published; source conditions retained
+Safety CPU,HW-004,Core screening,CD-017,CD-016,772100 CPU; TM20 y; two-channel source row,0.00004,4.74e-10,Published; source conditions retained
+Expansion interface,HW-004,Core screening,CD-019,CD-018,Right-side interface counted once; TM20 y,0.00000218,2.79e-11,Published; source conditions retained
+Pump safety output,HW-005,Core screening,CD-025,CD-024,2-channel reduced detection row; load/test pulses open,0.000206,4.87e-9,Published; source conditions retained
+Pilot safety output,HW-007,Core screening,CD-027,CD-026,1-channel reduced detection row; load/test pulses open,0.000104,2.45e-9,Published; source conditions retained
+Drive STO,HW-006,Core screening,CD-029,CD-028,"ABB ACS580 R0 dual STO; T1 20 y, torque only",0.0000028,2.68e-9,Published; source conditions retained
+Pilot 0331-C,HW-008,Core screening,CD-045,CD-045,No proof credit; complete renewal 2 y; clean air,0.00067452,7.7e-8,Rate approximation; PFH proxy only
+Valve 2031 CFA,HW-010,Core screening,CD-050/060,CD-050,Static clean tight shutoff; PTC15%; annual proof; complete renewal 2 y,0.003508599,4.33e-7,Rate approximation; PFH proxy only
+Lower restart switch,HW-002,Separate restart device screen,CD-008,CD-009,Same source conditions as HH; restart exposure unquantified,0.0003,3.5e-8,Published; source conditions retained
+B0 feedback/request DI,HW-004,Not included,CD-021/023,CD-020/022,Alternative 1-/2-channel source rows; number and configuration open,ND,ND,No allocation or assumed zero
+Core arithmetic subtotal,SIF-001 subset,Mixed conditions,Rows 5–13,Rows 5–13,"No feedback, restart or shared resources; not a whole SIF estimate",0.004857999,5.557339e-7,"First-order sum, not a validated bound"
+1MM standstill module,HW-011,Separate module screen,CD-070,CD-071,TM20 y; safe encoder excluded,0.000204,2.35e-9,Published; source conditions retained
+VEGABAR 82 pressure device,HW-014,Separate candidate screen,CD-075,CD-076,T1 1 y; diagnosis interval and threshold open,0.00037,4.4e-8,Published; source conditions retained
+Closed position,HW-012,Not included,CD-063,CD-063,B10D only; cycles/coupling and channel configuration missing,ND,ND,No rate conversion
+Flow confirmation,HW-013,Not included,CD-064–069,CD-064–069,Screened Promag P300; 50 h source process safety time; not qualified,ND,ND,No credit
+"Pump mechanics, wiring, electrical/air dependencies",HW-006/014,Not included,Data Gaps,Data Gaps,"Coast/backdrive, common failures, air vent and supply conditions unknown",ND,ND,Not zero
+Core + lower + 1MM + pressure,Illustration,Mixed conditions,Rows 16/14/17/18,Same,Not a restart model; shows only scale if these independent device terms were added,0.005731999,6.370838999999999e-7,Not a full SIF estimate
+Remaining budget | core,SRS-018,Arithmetic only,Summary!B13,—,Other dangerous contributions must fit remaining budget,0.005142001,ND,Strict inequality; not independent risk allocation
+Remaining budget | extended illustration,SRS-018,Arithmetic only,Summary!B13,—,Unresolved terms still present,0.004268001,ND,"Model allocation, not measured data"
+HH published-model cross-check,HW-001,Source model only,CD-002/003; CAL-D05–08,—,SRC-013 §4.3; residual DU horizon 10 y; not additional contribution,0.00029127,ND,Computed before published rounding

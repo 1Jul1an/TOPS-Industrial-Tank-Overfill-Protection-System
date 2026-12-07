@@ -1,0 +1,20 @@
+ID,Classification,Definition,Basis / limitation
+ASM-01,Scenario assumption,Fixed atmospheric tank; batch filling and controlled emptying; single inlet pump.,Tank geometry and venting unverified.
+ASM-02,Scenario assumption,"Aqueous NaOH, 1 mol/L.","SRC-009 supports chemical hazards, not industrial material suitability."
+ASM-03,Scenario assumption,10 m³ nominal volume; levels expressed as volume fractions.,Volume-to-level conversion unverified.
+ASM-04,Scenario assumption,Maximum inflow 10 m³/h; credited outflow 0 m³/h.,Confirm maximum flow and hydraulic conditions.
+ASM-05,Scenario assumption,Normal stop 80%; HH 90%; maximum permitted 95%; nominal overflow 100%.,Not verified physical limits or instrument setpoints.
+ASM-06,Functional concept,Detect high-high level and interrupt inflow; latch trip until deliberate reset.,Functional intent.
+ASM-07,Functional concept,Pump stopped and inlet isolation valve closed; no sustained inflow.,Physical effectiveness unverified.
+ASM-08,Functional concept,BPCS separate from SIS; SIS overrides routine commands.,Independence not demonstrated; no BPCS credit.
+ASM-09,Conceptual architecture,"HH sensing, safety logic and final elements; feedback concept.",See Safety Concept and Safety Calculations; application qualification is required.
+ASM-10,Conditional result,Candidate low demand: 0.3 demands/year.,0.3 demands/year; annual proof and two-year renewal assumed.
+ASM-11,Scope,"No networking, pressure control or general plant automation.","Mechanical, hydraulic and chemical interfaces remain relevant."
+ASM-12,Conditional result,SIF-001 requires SIL 2 for the base scenario.,Graph X4/W2; sensitive to assumptions.
+ASM-001,Scenario assumption,"Indoor, ventilated, ambient-temperature installation; no heating or mixing; one operator in local spill zone.","Layout, occupancy, compatibility and ambient envelope unverified."
+ASM-002,Scenario assumption,20% conditional occupancy during demand; no assured avoidance.,F_B / P_B; SRC-010 guidance.
+ASM-003,Scenario assumption,Qualitative C categories; illustrative W calibration D = 1/year.,academic methodology graph; SRC-010 F/P/W guidance; no site risk criteria.
+ASM-004,Scenario assumption,100 fill/restart opportunities/year; 0.003 potential demand/opportunity; aggregate 0.3/year.,"Engineering estimate, not measured plant statistics. Includes uncontrolled starts."
+ASM-005,Risk assessment assumption,No independent safeguard credit.,"No verified bund, alarm response, PPE effectiveness or isolation."
+ASM-006,Functional concept,"Reset only below 80%, with fault cleared, bypass inactive and isolation confirmed; separate start.",Reset and feedback feasibility unverified.
+ASM-007,Scenario assumption,No safety dependency on fill continuity.,"Confirm pump deadhead, transient pressure and downstream effects."

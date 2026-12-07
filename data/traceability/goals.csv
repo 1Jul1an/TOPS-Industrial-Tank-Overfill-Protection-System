@@ -1,0 +1,5 @@
+Goal ID,Preliminary goal,SIF,Hazards,Integrity,Valid requirement links
+SG-001,Prevent hazardous overflow by terminating and isolating inflow on a dangerous level demand.,SIF-001,HAZ-001; HAZ-002,Conditional SIL 2,26
+SG-002,"Prevent unintended refill while tripped, faulted or in maintenance; controlled reset and separate start.",SIF-001,HAZ-001; HAZ-002,Within SIF-001 integrity target,32
+SG-003,Prevent exposure from retained liquid or other loss of containment.,No SIF allocated,HAZ-003; HAZ-005,Separate assessment needed,2
+SG-004,Avoid hazardous effects of stopping inflow; verify hydraulic and downstream safety.,No SIF allocated,HAZ-004,Separate assessment needed,1

@@ -1,0 +1,7 @@
+ID,Failure / condition,Hazard link,Effect and hazard
+FM-01,"HH sensor missing, stuck low, wrong scale, fouling",HAZ-001/002,No trip or late trip; assess detection and fault response.
+FM-02,"Logic frozen, wrong threshold, output stuck",HAZ-001/002,No effective stop; logic and output path may fail.
+FM-03,"Pump continues, isolation valve stuck open/leaks, siphoning",HAZ-001/002,Command not physical isolation; verify combined final action and residual flow.
+FM-04,Loss of power or signal/wiring; restoration,HAZ-001/002,May remove protection or cause restart; safe loss behavior proposed. No CAN/network assumed.
+FM-05,"Shared supply, sensor location/fouling, common wiring, maintenance/configuration error",HAZ-001/002,BPCS and SIS may fail together; no independence or CCF credit.
+FM-06,"False HH, erroneous trip, faulty feedback",HAZ-004; HAZ-002,Unexpected stop or unsafe restart permission; distinguish availability from hydraulic hazard.

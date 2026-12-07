@@ -1,0 +1,2 @@
+SIF ID,Function,Physical safe state,Demand mode,Integrity objective,Basis / limitation
+SIF-001,"Independent HH protection: stop inlet pump and close inlet valve, latch trip; inhibit filling if protection unavailable.",Pump stopped; inlet valve closed; no sustained inflow.,Candidate low demand (0.3/year).,Conditional required SIL 2; PFDavg < 0.01; architecture and systematic integrity also required.,"TOPS-HARA-001; RG-01/02; ASM-06–10/12. Required, not achieved."

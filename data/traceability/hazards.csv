@@ -1,0 +1,6 @@
+Hazard ID,Operating situation,Hazardous event,Consequence,Disposition (HARA),Valid requirement links
+HAZ-001,Filling / normal stop,Continued inflow beyond safe level; overflow,"Corrosive liquid contact: severe burns/eye injury; spill to drains, property damage","Open: demand, exposure, timing, independence",29
+HAZ-002,"Trip, idle, restart, return from test",Unexpected inflow; overflow,Same corrosive release; unexpected exposure,"Open: restart, bypass controls; same aggregate demand envelope",29
+HAZ-003,Maintenance / proof test,Direct contact with retained liquid or unintended process movement (without overflow),Burns/eye injury; possible mechanical injury,Separate occupational/process assessment; not covered by SIF-001,1
+HAZ-004,Filling / trip,Interrupted supply; possible pressure transient/deadhead,Loss of availability; possible rupture/release if pressure unmanaged,"Confirm sequencing, hydraulic safety and downstream dependency",1
+HAZ-005,Any / storage,Loss of containment not due to overflow,"Chemical contact, spill, contamination",Separate process/mechanical hazard analysis; no risk acceptance,1

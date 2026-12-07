@@ -1,0 +1,32 @@
+Parameter,Value,Unit,Basis / interpretation
+Nominal volume,10,m³,ASM-03; SYS
+Maximum net flow,10,m³/h,ASM-04; zero credited outflow
+Normal stop fraction,0.8,%,ASM-05
+HH fraction,0.9,%,ASM-05
+Maximum permitted fraction,0.95,%,ASM-05
+Nominal overflow fraction,1,%,ASM-05
+Static level uncertainty volume,0.05,m³,ASM-008; late threshold allowance
+Dynamic detection lag,18,s,ASM-008; after threshold condition becomes available
+Residual volume,0.05,m³,ASM-009; finite tail after t₃
+Engineering margin,0.1,m³,"ASM-009; reserved, not available for nominal response"
+Specified response time,72,s,ASM-009; recognition to physical endpoint
+Command delay limit,5,s,ASM-009; included in 72 s
+Max valid input age,2,s,Acquisition and feedback age; not sensor movement evidence
+Max net flow per second,0.002777777777777778,m³/s,Calculated
+HH to maximum permitted buffer,0.5,m³,Calculated
+Idealized upper time,180,s,Before allowances
+Static level uncertainty,0.5,pp,Percentage points of nominal volume
+Dynamic detection volume,0.05,m³,At maximum flow
+Total Verror,0.1,m³,Static + dynamic
+Available response time,90,s,"After error, residual and margin"
+Response inflow,0.2,m³,Maximum flow for the full specified response
+Actuation time remaining,67,s,If full command delay used
+Modeled final tank volume,9.35,m³,True HH + error + response + residual
+Design volume with margin,9.45,m³,Includes engineering margin
+Unallocated reserve,0.05,m³,Remaining to 95% including engineering margin
+Unallocated time reserve,18,s,Equivalent at maximum flow
+True HH to recognition,36,s,Only at continuous maximum inflow
+True HH to physical endpoint,108,s,Only at continuous maximum inflow
+Max rising level rate,0.027777777777777776,pp/s,Process envelope only; not a SIS rise-rate diagnostic
+Lower switch nominal threshold,79,% of nominal volume,ASM-013; dry upper bound strictly <80% verified separately
+Budget arithmetic status,Within allocation,—,"Checks numerical allocation only, not physical feasibility"

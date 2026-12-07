@@ -1,0 +1,326 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17" type="device">
+  <diagram id="architecture-1" name="Process and hardware architecture">
+    <mxGraphModel dx="1200" dy="820" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1200" pageHeight="850">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="TOPS-ARCH-001 | Process and hardware architecture" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#225D60;strokeColor=none;fontColor=#FFFFFF;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="15" width="1140" height="40"/>
+        </mxCell>
+        <mxCell id="meta" value="TOPS | Conceptual design and simulation" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=none;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="60" width="1140" height="25"/>
+        </mxCell>
+        <mxCell id="bpcs" value="HW-015 BPCS / operator&#10;80% normal stop; no risk credit" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F1F1F1;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="110" width="220" height="75"/>
+        </mxCell>
+        <mxCell id="hh" value="HW-001 HH switch&#10;90% nominal; 8/16 mA" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="220" width="220" height="75"/>
+        </mxCell>
+        <mxCell id="lo" value="HW-002 restart switch&#10;79% nominal; 8/16 mA" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="330" width="220" height="75"/>
+        </mxCell>
+        <mxCell id="ai" value="HW-003 PNOZ 4AI&#10;code validity; flow / air inputs candidate" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="290" y="230" width="200" height="100"/>
+        </mxCell>
+        <mxCell id="cpu" value="HW-004 PNOZ m B0&#10;SIF / latch / inhibit" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="535" y="225" width="200" height="105"/>
+        </mxCell>
+        <mxCell id="do1" value="HW-005 dual safe DO" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="780" y="115" width="180" height="60"/>
+        </mxCell>
+        <mxCell id="sto" value="HW-006 ACS580 dual STO" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="980" y="115" width="190" height="60"/>
+        </mxCell>
+        <mxCell id="do2" value="HW-007 DTT safe DO" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="780" y="245" width="180" height="60"/>
+        </mxCell>
+        <mxCell id="sol" value="HW-008 Bürkert 0331-C&#10;3/2 pilot; vent on loss" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="980" y="245" width="190" height="75"/>
+        </mxCell>
+        <mxCell id="pump" value="Inlet pump / coast" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F1F1F1;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="780" y="390" width="180" height="70"/>
+        </mxCell>
+        <mxCell id="valve" value="HW-010 Bürkert 2031 CFA&#10;Integral spring-return NC valve" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="980" y="390" width="190" height="85"/>
+        </mxCell>
+        <mxCell id="flow" value="HW-013 independent flow evidence&#10;Not yet qualified" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF1D8;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="980" y="520" width="190" height="75"/>
+        </mxCell>
+        <mxCell id="tank" value="Atmospheric tank&#10;NaOH 1 mol/L; 10 m³&#10;Qmax 10 m³/h; 95% limit" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F1F1F1;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="980" y="635" width="190" height="85"/>
+        </mxCell>
+        <mxCell id="fb1" value="HW-011 standstill&#10;1MM + safe encoder candidate" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF1D8;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="535" y="395" width="200" height="75"/>
+        </mxCell>
+        <mxCell id="fb2" value="HW-012 closed position&#10;ZR235 candidate" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF1D8;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="535" y="505" width="200" height="75"/>
+        </mxCell>
+        <mxCell id="pwr" value="HW-014 segregated 24 VDC + dry air&#10;VEGABAR 82 supply pressure candidate&#10;Air loss must trip both paths" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF1D8;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="480" width="425" height="100"/>
+        </mxCell>
+        <mxCell id="note" value="Both STOP and CLOSE plus no sustained inflow required. Amber: feedback or energy feasibility gaps. No online coverage for valve/pilot credited. Physical flow path: pump → valve → flow observation → tank." style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=none;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="745" width="1130" height="65"/>
+        </mxCell>
+        <mxCell id="e1" value="requests" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;" edge="1" parent="1" source="bpcs" target="cpu">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e2" value="HH current" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="hh" target="ai">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e3" value="lower current" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="lo" target="ai">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e4" value="safe inputs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="ai" target="cpu">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e5" value="STOP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="cpu" target="do1">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e6" value="STO A/B" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="do1" target="sto">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e7" value="CLOSE" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="cpu" target="do2">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e8" value="24 V" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="do2" target="sol">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e9" value="air / vent" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="sol" target="valve">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e10" value="torque removal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="sto" target="pump">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e11" value="liquid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="pump" target="valve">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e12" value="inflow" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="valve" target="flow">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e13" value="liquid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="flow" target="tank">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e14" value="speed" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;" edge="1" parent="1" source="pump" target="fb1">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e15" value="position" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;" edge="1" parent="1" source="valve" target="fb2">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e16" value="standstill" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;" edge="1" parent="1" source="fb1" target="cpu">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e17" value="closed" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;" edge="1" parent="1" source="fb2" target="cpu">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e18" value="flow signal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;" edge="1" parent="1" source="flow" target="ai">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e19" value="pressure" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;" edge="1" parent="1" source="pwr" target="ai">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e20" value="air supply" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;" edge="1" parent="1" source="pwr" target="sol">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="architecture-2" name="Software modules and contracts">
+    <mxGraphModel dx="1200" dy="820" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1100" pageHeight="700">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="TOPS-ARCH-001 | Software modules and contracts" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#225D60;strokeColor=none;fontColor=#FFFFFF;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="15" width="1040" height="40"/>
+        </mxCell>
+        <mxCell id="meta" value="TOPS | Conceptual design and simulation" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=none;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="60" width="1040" height="25"/>
+        </mxCell>
+        <mxCell id="oracle" value="SW-007 Plant oracle&#10;True volume, virtual clock&#10;Fault injection, plant states" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F1F1F1;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="120" width="240" height="100"/>
+        </mxCell>
+        <mxCell id="in" value="Threshold codes, acquisition time, quality, energy, requests, proof status, feedback" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F1F1F1;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="290" width="240" height="110"/>
+        </mxCell>
+        <mxCell id="val" value="SW-001 Validate&#10;code, age, order, quality, diagnosed fault" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="320" y="290" width="225" height="110"/>
+        </mxCell>
+        <mxCell id="state" value="SW-003 State / latch / priority / reset and start guards&#10;Both dry + isolation + fresh edges" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="595" y="190" width="230" height="140"/>
+        </mxCell>
+        <mxCell id="super" value="SW-006 Shutdown supervision&#10;72 s deadline; feedback valid" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="320" y="460" width="225" height="95"/>
+        </mxCell>
+        <mxCell id="out" value="SW-005 Safe outputs / status" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="870" y="205" width="200" height="85"/>
+        </mxCell>
+        <mxCell id="ext" value="STOP/CLOSE, permit, trip, fault, failed shutdown, maintenance, availability" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F1F1F1;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="870" y="390" width="200" height="130"/>
+        </mxCell>
+        <mxCell id="e1" value="model stimuli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="oracle" target="in">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="in" target="val">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e3" value="virtual time" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;" edge="1" parent="1" source="oracle" target="super">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e4" value="valid / fault" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="val" target="state">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e5" value="feedback" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="val" target="super">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e6" value="timeout" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="super" target="state">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="state" target="out">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="out" target="ext">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="note" value="True volume is test oracle only, not a SIS input. Fresh unchanged codes do not prove sensor movement. No network or operational bypass." style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=none;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="620" width="1040" height="50"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="architecture-3" name="State and transition model">
+    <mxGraphModel dx="1200" dy="820" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1120" pageHeight="790">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="TOPS-ARCH-001 | State and transition model" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#225D60;strokeColor=none;fontColor=#FFFFFF;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="15" width="1060" height="40"/>
+        </mxCell>
+        <mxCell id="meta" value="TOPS | Conceptual design and simulation" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=none;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="60" width="1060" height="25"/>
+        </mxCell>
+        <mxCell id="boot" value="INHIBITED&#10;Boot / restoration&#10;Latch set; STOP/CLOSE" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="145" width="250" height="95"/>
+        </mxCell>
+        <mxCell id="ready" value="READY / IDLE&#10;Latch clear; STOP/CLOSE" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="430" y="145" width="250" height="95"/>
+        </mxCell>
+        <mxCell id="fill" value="FILLING&#10;Permit BPCS RUN/OPEN" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="830" y="145" width="250" height="95"/>
+        </mxCell>
+        <mxCell id="stop" value="NORMAL STOP / EMPTYING&#10;STOP/CLOSE; no HH latch" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="830" y="330" width="250" height="95"/>
+        </mxCell>
+        <mxCell id="trip" value="TRIPPED / FAULT&#10;STOP/CLOSE; latch set" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF1D8;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="430" y="330" width="250" height="95"/>
+        </mxCell>
+        <mxCell id="maint" value="MAINTENANCE&#10;Inhibit; managed isolation" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF1D8;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="330" width="250" height="95"/>
+        </mxCell>
+        <mxCell id="fail" value="FAILED SHUTDOWN&#10;STOP/CLOSE; inhibit; emergency response" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F6DEDC;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="430" y="525" width="250" height="95"/>
+        </mxCell>
+        <mxCell id="e1" value="valid fresh reset + both dry" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="boot" target="ready">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e2" value="fresh start + both dry" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="ready" target="fill">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e3" value="normal / manual stop" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="fill" target="stop">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e4" value="isolation confirmed" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="stop" target="ready">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e5" value="HH / fault" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="fill" target="trip">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e6" value="HH / fault" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="ready" target="trip">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e7" value="cause cleared + fresh reset" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="trip" target="ready">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e8" value="maintenance" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="boot" target="maint">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e9" value="restored" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="maint" target="boot">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e10" value="invalid / deadline" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="trip" target="fail">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e11" value="unconfirmed by deadline" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="stop" target="fail">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e12" value="isolation restored; latch stays" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="fail" target="trip">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="note" value="Global priority: energy loss / HH / diagnosed fault → safe outputs and latch; maintenance inhibits; STOP precedes start. Held or simultaneous requests cannot restart. Maintenance entry forces stop from any state. Feedback checked after stop, not during permitted fill." style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=none;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="685" width="1050" height="65"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="architecture-4" name="Boolean failure model">
+    <mxGraphModel dx="1200" dy="820" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1150" pageHeight="770">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="TOPS-ARCH-001 | Boolean failure model" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#225D60;strokeColor=none;fontColor=#FFFFFF;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="15" width="1090" height="40"/>
+        </mxCell>
+        <mxCell id="meta" value="TOPS | Conceptual design and simulation" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=none;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="60" width="1090" height="25"/>
+        </mxCell>
+        <mxCell id="top" value="TOP: loss of SIF-001 on demand&#10;not (sensing AND logic AND STOP AND CLOSE AND physical endpoint)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F6DEDC;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="225" y="115" width="700" height="85"/>
+        </mxCell>
+        <mxCell id="or" value="OR" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF1D8;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="530" y="245" width="90" height="50"/>
+        </mxCell>
+        <mxCell id="s" value="HH switch / AI&#10;missed or late trip" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="25" y="365" width="200" height="95"/>
+        </mxCell>
+        <mxCell id="l" value="Logic / configuration&#10;missed safe command" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="250" y="365" width="200" height="95"/>
+        </mxCell>
+        <mxCell id="p" value="STOP path&#10;DO / STO / pump coast" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="475" y="365" width="200" height="95"/>
+        </mxCell>
+        <mxCell id="v" value="CLOSE path&#10;DO / pilot / 2031 integral valve" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="700" y="365" width="200" height="95"/>
+        </mxCell>
+        <mxCell id="f" value="Physical endpoint&#10;leak / siphon / excess time" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DDEDEA;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="925" y="365" width="200" height="95"/>
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="or" target="top">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="s" target="or">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="l" target="or">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="p" target="or">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="v" target="or">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=0;" edge="1" parent="1" source="f" target="or">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="cc" value="Shared cause C&#10;Crossfeed, common supply, contamination, systematic errors; count once" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF1D8;strokeColor=#507B7B;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="250" y="515" width="650" height="80"/>
+        </mxCell>
+        <mxCell id="e7" value="shared / dependent" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40595B;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;" edge="1" parent="1" source="cc" target="or">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="note" value="Separate restart failure: false dry OR false isolation OR guard/latch/override error; combine with unsafe refill exposure. No parallel final-element credit, no assumed independence or beta. See Safety Calculations for conditional PFDavg and dependency assessment." style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=none;fontColor=#173D40;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="650" width="1070" height="65"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

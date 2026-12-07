@@ -1,0 +1,28 @@
+SIF-001 | Complete conditional model,,,,,,
+"v1.1 • 07 Dec 2026 • Union-bound screen: all required paths, no redundant risk-reduction credit. Inputs in blue are assumed bounds/counts, not measured.",,,,,,
+,,,,,,
+Term,Design / event,Count or rate,Unit PFD / exposure,PFD term,Classification,Scope / assumption
+Core shutdown chain,HW-001/003–010,1,0.004857999,0.004857999,Published + derived,Retain static clean 2031; annual partial proof and 2 y complete renewal. Core includes one 4AI row.
+Restart switch,HW-002,1,0.0003,0.0003,Published,"Count full source PFD conservatively, no credit from coincidence with HH."
+Standstill monitor,HW-011,1,0.000204,0.000204,Published,1MM safe-encoder mode; encoder/coupling excluded.
+Pressure transmitter,HW-014,1,0.00037,0.00037,Published,VEGABAR 82 candidate; pressure application and timing conditional.
+Additional analog inputs,HW-003,3,0.0000199,0.0000597,Assumed count,"4AI total four row-equivalents (HH, lower, flow, pressure). Conservative if data per module; no claim exact wiring."
+Digital input allowance,HW-004,4,0.000338,0.001352,Assumed count,"Four single-channel equivalents: valve position, stop, reset, start. 1MM uses expansion. Remaining requests/status covered by residual guard term; vary count."
+Known/allocated device subtotal,,,,0.007143699,Conditional device terms,Source conditions must hold. Not a lower bound or field estimate.
+Encoder / coupling,HW-011,1,0.00025,0.00025,Assumed upper bound,Dangerous false standstill or invalid timing outside 1MM data. No encoder rate claimed.
+Position feedback assembly,HW-012,1,0.00025,0.00025,Assumed upper bound,"False closed, switch wear/mount/coupling. B10D only; no FIT conversion. Includes all residual position effects."
+Flow confirmation chain,HW-013,1,0.00025,0.00025,Assumed upper bound,"False no-flow or late report, including unqualified flow device. Promag not credited; 72 s applicability unproven."
+Pump / hydraulic endpoint,HW-006/010,1,0.00025,0.00025,Assumed upper bound,"Coast, backdrive, sustained flow/siphon and residual timing outside STO/valve certified boundary; excludes valve failures already counted."
+Pressure / air interface,HW-014,1,0.00025,0.00025,Assumed upper bound,"Pressure tapping, threshold, vent/exhaust and detection latency outside device and pilot data; shared events counted below."
+Restart / request / proof interfaces,HW-015; SRS-011–019,1,0.00025,0.00025,Assumed upper bound,"False permissive, status/wiring and extra guard interface failures not already in switch/DI/CPU terms. Per relevant opportunity; no multiplication by HH demand rate."
+Residual feedback/endpoint subtotal,,,,0.0015,Scenario only,Equal round-number bounds; no field confidence claimed. All include applicable undetected and repair exposure.
+External latent shared fault,HW-003–015,50,0.00000876,0.000438,Assumed aggregate FIT,"Single external event class (cross-feed/short, shared contamination etc.); 2 y full restoration, no interim proof credit; not a beta factor."
+Demand-linked dependency,BPCS/SIS/environment,1,0.0005,0.0005,Assumed upper bound,P(shared dangerous event | relevant demand); not calendar unavailability. E.g. demand-inducing supply/configuration disturbance; excludes latent term.
+Unavailable when demand occurs,Test / repair / restore,1,0.0001,0.0001,Assumed upper bound,"Residual probability of exposed demand during test/repair, after inhibition and isolation. No operational bypass assumed; includes remaining unavailable states outside source models."
+Total additional assumptions,,,,0.002538,Scenario only,"No independence multiplication; disjoint accounting of terms, overlaps conservatively retained."
+Complete modeled SIF PFDavg,SIF-001,,,0.009681699,Conditional union bound,Upper bound ONLY if every component term and application limit is valid and all relevant failures bounded; otherwise no established numerical result.
+Headroom to strict ceiling,SRS-018,,,0.000318301,Arithmetic,"Positive means model satisfies numerical target, not achieved SIL."
+Numerical result,TC-023,,,Conditional pass,Conditional only,Architectural and systematic evidence separate; TC-023 not fully passed.
+Equal residual bound threshold,Six residual classes,,,0.0003030501666666667,Strict upper limit,For equal per-class bounds with other assumptions fixed; need each strictly below this or sum below total budget.
+Max residual aggregate,Six residual classes,,,0.0018183010000000002,Strict upper limit,"Inverse budget, not empirical reliability. Negative means no feasible residual allocation."
+Known device PFH screen,Not whole SIF,,,6.531799e-7,Mixed source conditions,No PFH invented for residual probability bounds; no high-demand claim.

@@ -1,0 +1,304 @@
+Design ID,TC ID,Evidence status,Result,Link check
+HW-001,TC-001,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-001,TC-002,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-001,TC-003,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-001,TC-005,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-001,TC-006,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-001,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-001,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-001,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-001,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-001,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-001,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-001,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+HW-001,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-002,TC-005,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-002,TC-006,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-002,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-002,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-002,TC-011,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-002,TC-012,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-002,TC-017,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-002,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-002,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-002,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-002,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-002,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+HW-002,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-003,TC-001,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-003,TC-002,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-003,TC-003,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-003,TC-005,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-003,TC-006,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-003,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-003,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-003,TC-011,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-003,TC-012,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-003,TC-017,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-003,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-003,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-003,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-003,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-003,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+HW-003,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-004,TC-001,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-002,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-003,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-004,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-005,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-006,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-009,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-010,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-011,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-012,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-013,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-014,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-015,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-016,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-019,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-004,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-004,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-004,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+HW-004,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-005,TC-002,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-005,TC-003,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-005,TC-004,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-005,TC-005,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-005,TC-006,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-005,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-005,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-005,TC-010,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-005,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-005,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-005,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-005,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-005,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+HW-005,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-006,TC-002,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-006,TC-003,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-006,TC-004,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-006,TC-005,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-006,TC-006,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-006,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-006,TC-010,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-006,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-006,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-006,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-006,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-006,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+HW-006,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-006,TC-027,Requirement-level evidence link,Conceptual assessment; not component qualification,OK
+HW-007,TC-002,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-007,TC-003,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-007,TC-004,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-007,TC-005,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-007,TC-006,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-007,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-007,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-007,TC-010,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-007,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-007,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-007,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-007,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-007,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+HW-007,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-008,TC-002,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-008,TC-003,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-008,TC-004,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-008,TC-005,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-008,TC-006,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-008,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-008,TC-010,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-008,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-008,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-008,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-008,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-008,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+HW-008,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-008,TC-027,Requirement-level evidence link,Conceptual assessment; not component qualification,OK
+HW-010,TC-010,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-010,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-010,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-010,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-010,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-010,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+HW-010,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-010,TC-025,Requirement-level evidence link,Conceptual assessment; not component qualification,OK
+HW-010,TC-026,Requirement-level evidence link,Conceptual assessment; not component qualification,OK
+HW-010,TC-027,Requirement-level evidence link,Conceptual assessment; not component qualification,OK
+HW-011,TC-001,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-011,TC-004,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-011,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-011,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-011,TC-009,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-011,TC-011,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-011,TC-012,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-011,TC-013,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-011,TC-014,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-011,TC-015,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-011,TC-016,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-011,TC-017,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-011,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-011,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-011,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-011,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-011,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+HW-011,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-012,TC-001,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-012,TC-004,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-012,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-012,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-012,TC-009,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-012,TC-011,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-012,TC-012,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-012,TC-013,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-012,TC-014,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-012,TC-015,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-012,TC-016,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-012,TC-017,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-012,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-012,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-012,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-012,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-012,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+HW-012,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-013,TC-001,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-013,TC-004,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-013,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-013,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-013,TC-009,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-013,TC-011,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-013,TC-012,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-013,TC-013,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-013,TC-014,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-013,TC-015,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-013,TC-016,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-013,TC-017,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-013,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-013,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-013,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-013,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-013,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+HW-013,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-014,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-014,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-014,TC-010,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-014,TC-011,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-014,TC-013,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-014,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-014,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+HW-014,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+HW-014,TC-025,Requirement-level evidence link,Conceptual assessment; not component qualification,OK
+HW-014,TC-026,Requirement-level evidence link,Conceptual assessment; not component qualification,OK
+HW-015,TC-001,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-015,TC-004,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-015,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-015,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-015,TC-009,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-015,TC-013,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-015,TC-014,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-015,TC-015,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-015,TC-016,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-015,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-015,TC-019,Requirement-level evidence link,Simulation pass; not component qualification,OK
+HW-015,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+PR-001,TC-016,Requirement-level evidence link,Simulation pass; not component qualification,OK
+PR-001,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+PR-001,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+PR-001,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+PR-002,TC-025,Requirement-level evidence link,Conceptual assessment; not component qualification,OK
+PR-002,TC-026,Requirement-level evidence link,Conceptual assessment; not component qualification,OK
+PR-003,TC-010,Requirement-level evidence link,Simulation pass; not component qualification,OK
+PR-003,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+PR-003,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+PR-003,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+PR-003,TC-027,Requirement-level evidence link,Conceptual assessment; not component qualification,OK
+PR-004,TC-005,Requirement-level evidence link,Simulation pass; not component qualification,OK
+PR-004,TC-006,Requirement-level evidence link,Simulation pass; not component qualification,OK
+PR-004,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+PR-004,TC-011,Requirement-level evidence link,Simulation pass; not component qualification,OK
+PR-004,TC-012,Requirement-level evidence link,Simulation pass; not component qualification,OK
+PR-004,TC-017,Requirement-level evidence link,Simulation pass; not component qualification,OK
+PR-004,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+PR-004,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+PR-004,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+PR-004,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+PR-004,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+SW-001,TC-001,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-001,TC-002,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-001,TC-003,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-001,TC-005,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-001,TC-006,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-001,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-001,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-001,TC-009,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-001,TC-011,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-001,TC-012,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-001,TC-017,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-001,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-001,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-001,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+SW-001,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+SW-001,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+SW-003,TC-001,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-002,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-003,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-004,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-005,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-006,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-010,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-011,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-012,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-013,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-014,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-015,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-016,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-017,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-003,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+SW-003,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+SW-003,TC-023,Requirement-level evidence link,Conditional numerical pass; full SIL unproven; not component qualification,OK
+SW-003,TC-024,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+SW-005,TC-001,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-002,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-003,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-004,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-005,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-006,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-009,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-010,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-011,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-012,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-013,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-014,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-015,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-016,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-018,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-019,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-005,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+SW-005,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+SW-006,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-006,TC-009,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-006,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-006,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+SW-006,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+SW-007,TC-005,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-007,TC-006,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-007,TC-007,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-007,TC-008,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-007,TC-009,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-007,TC-010,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-007,TC-019,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-007,TC-020,Requirement-level evidence link,Simulation pass; not component qualification,OK
+SW-007,TC-021,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK
+SW-007,TC-022,Requirement-level evidence link,Partial simulation evidence; not component qualification,OK

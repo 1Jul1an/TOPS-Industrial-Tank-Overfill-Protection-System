@@ -1,0 +1,15 @@
+Failure ID,Design item,Failure mode,Classification,Effect,Mitigation / detection,Planned verification
+FM-A01,HW-001,Stuck dry or delayed wet,Dangerous latent,Missed HH,"No freshness credit; wet/dry proof, threshold/lag evidence",TC-006/020/022/024
+FM-A02,HW-001/002/003,Open/short/out-of-band current,Detected if invalid; valid-code mimic latent,False or missed demand,Invalid bands trip; prove fault classification,TC-005/007/021/024
+FM-A03,HW-002,Stuck dry,Dangerous latent,Unsafe restart,HH wet/lower dry trips; otherwise latent; proof and physical upper bound,TC-006/012/017/024
+FM-A04,HW-003/004,Acquisition or logic failure,Dangerous or safe,Both commands lost,"Certified configuration, diagnostics and timing; no assumed raw rates",TC-007/021/023
+FM-A05,HW-005/006,STO fails or pump coasts/backdrives,Dangerous,Pump not stopped,Dual STO; independent standstill; verify coast/backdrive,TC-008/009/022
+FM-A06,HW-007/008,Output held high or pilot fails to vent,Dangerous,Valve fails to close,Deenergize to trip; output/wiring proof; pilot rates,TC-007/021/024
+FM-A07,HW-010,Diaphragm valve stuck or leaks,Dangerous,Inflow not isolated,Tight shutoff rates; no PVST credit; leak test/renewal,TC-022/023/024
+FM-A08,HW-011/012/013,False stopped/closed/isolated evidence,Dangerous,Unsafe reset/start,Independent validated evidence; invalid/unknown inhibit; feedback data gaps,TC-008/009/012/014
+FM-A09,HW-014,Loss of electrical power,Safe if all paths deenergize; dependent faults possible,Unexpected run/open or failed trip,"Segregate feeds, no crossfeed; restore inhibited",TC-010/021/022
+FM-A10,HW-014,Air loss or trapped actuator pressure,Dangerous if pump continues or valve held open,Failed physical endpoint,"Air monitor trips pump; direct vent; check pressure threshold, tubing and timing",TC-010/021/022
+FM-A11,SW-001/003/005,Invalid state/guard or priority,Systematic dangerous,Unsafe permission or missed demand,Deterministic guards; safe defaults; independent review and fault injection,TC-004/006/010–018
+FM-A12,SW-006,Shutdown timer or feedback fault,Systematic dangerous,Unconfirmed stop accepted,72 s deadline; all evidence required; no restart,TC-008/009/020
+FM-A13,PR-001/004,Incomplete proof/restoration,Dangerous latent,Undetected accumulated failures,Manual-specific coverage; renewal evidence; overdue blocks filling,TC-018/023/024
+FM-A14,HW-015/PR-002/003,"BPCS override, hydraulic or containment failure",Dependent / separate process hazard,"Overfill, leak, surge",SIS dominates; no BPCS credit; separate assessments,TC-004/021/025–027

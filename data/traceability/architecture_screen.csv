@@ -1,0 +1,26 @@
+Parameter,Value,Unit,Basis / interpretation
+Old static ASCO SU,764,FIT,SRC-019; rejected assembly
+Old static N1 SU,181,FIT,SRC-018 Table 1
+Old static ASCO DU,188,FIT,SRC-019
+Old static N1 DU,403,FIT,SRC-018 Table 1
+Old FC dangerous closing,212,FIT,SRC-017; no full split
+Old static N1 SFF,0.3099315068493151,%,Actuator alone
+Old dynamic N1 SFF,0.43243243243243246,%,Actuator alone
+Old static assembly illustrative SFF,0.5406178489702517,%,"Only known categories; FC all dangerous, no safe data; not actual assembly SFF"
+New pilot SU,50,FIT,CD-043
+New pilot DU,77,FIT,CD-045
+New valve SU,85,FIT,CD-048
+New valve DU clean static,433,FIT,CD-050; tight shutoff
+New illustrative SFF,0.20930232558139536,%,Known device categories; Route 1H insufficient; Route 2H required
+Proof interval,8760,h,1 y candidate
+Renewal interval,17520,h,"2 y candidate; full restoration assumption, not validated"
+Static clean test coverage,0.15,%,CD-060; rounded source coverage
+Static severe DU,784,FIT,CD-051
+Static severe coverage,0.09,%,SRC-029 Table 8
+Valve clean: 1 y renewal,0.0018965400000000002,1,First-order rate-only illustration; full restoration at 1 y
+Valve clean: 2 y renewal,0.0035085990000000003,1,Approximate; no repair/testing downtime included
+Valve clean: 10 y renewal,0.016405071,1,Sensitivity; exceeds entire SIF SIL2 ceiling alone
+Valve severe: 2 y renewal,0.006558787200000001,1,"Sensitivity, not confirmed service"
+Pilot: 2 y renewal,0.00067452,1,No proof credit; full restoration assumption
+SIF ceiling,0.01,1,Comparison only; no SIF sum or achieved SIL
+Verdict,Conditional / incomplete,—,"Meaningful component screens; complete SIF blocked by feedback, energy, compatibility and architecture evidence"

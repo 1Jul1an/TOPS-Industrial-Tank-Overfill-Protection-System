@@ -1,0 +1,14 @@
+Maintenance and service sensitivity,,,,,,,,,
+"Only pilot and valve contributions change; other published core terms held fixed. No repair, test downtime or dependency credit. Use whole renewal multiples of proof interval.",,,,,,,,,
+,,,,,,,,,
+Case,Valve λDU (FIT),Valve PTC,Proof (y),Renewal (y),Valve PFD,Pilot PFD,Core screen,Budget remaining,Interpretation
+Static clean | base,433,0.15,1,2,0.003508599,0.00067452,0.004857999,0.005142001,project reproduction; clean/SSI2 conditional
+Static clean | 1 y renewal,433,0.15,1,1,0.0018965400000000002,0.00033726,0.0029086800000000007,0.00709132,Full renewal each year
+Static clean | 10 y renewal,433,0.15,1,10,0.016405071000000004,0.0033726,0.020452551000000003,-0.010452551000000003,Sensitivity; valve alone exceeds ceiling
+Static severe | 2 y renewal,784,0.09,1,2,0.006558787200000001,0.00067452,0.007908187200000001,0.0020918127999999987,Severe service sensitivity; static >200 h
+Dynamic clean | 2 y renewal,424,0.09,1,2,0.0035470992000000002,0.00067452,0.004896499200000001,0.005103500799999999,100 filling opportunities/y make duty confirmation material
+Dynamic severe | 2 y renewal,791,0.05,1,2,0.006755931,0.00067452,0.008105331,0.0018946689999999999,Dynamic severe; no PVST
+Static clean | 6 mo proof,433,0.15,0.5,2,0.0033663585,0.00067452,0.0047157585,0.0052842415,No extra online DC; complete restoration unchanged
+Static clean | 2 y proof,433,0.15,2,2,0.0037930800000000003,0.00067452,0.005142480000000001,0.004857519999999999,Proof coincides with assumed full renewal
+Static clean | residual-rate cross-check,433,0.15011547344110854,1,2,0.00350838,0.00067452,0.004857780000000001,0.005142219999999999,Exact residual 368 FIT; rounded 15% base preserved
+Static clean | no proof credit,433,0,1,2,0.0037930800000000003,0.00067452,0.005142480000000001,0.004857519999999999,Conservative sensitivity to unproven procedure effectiveness

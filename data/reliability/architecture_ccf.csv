@@ -1,0 +1,23 @@
+"Architectural integrity, dependencies and verdict",,,,,
+"ND = not derivable. CCF example is explicitly hypothetical; no TOPS beta, no double count of manufacturer internal redundancy.",,,,,
+,,,,,
+Criterion / dependency,Design / requirement,Evidence / result,Status,Technical limitation,Source
+HH / lower switches,HW-001/002,Type A; HFT0 each; SC3; published SFF >60%,Not demonstrated,"Distinct threshold functions, no HH redundancy. Validate fault-code handling, proof coverage and placement.",SRC-013/014
+Logic and I/O,HW-003/004/005/007,Published SIL rows; exact type/HFT/SC and use conditions not confirmed,Not demonstrated,"CPU/AI/DO boundaries, DI count and load/diagnostics unresolved. Internal redundancy retained only in published metrics.",SRC-015/016
+STO,HW-006,Type A HFT1; SFF 99.8%; source SIL3; exact SC unresolved,Not demonstrated,Dual STO internal scope only; pump/coast/backdrive and current variant open.,SRC-021
+Pilot + integrated valve,HW-008/010,Type A HFT0 each; SC3 certificate basis; Route 2H conditional,Not demonstrated,Known-category SFF 20.93%; HFT0 Route 1H screen fails SIL2 (Type A needs ≥60%). Verify entire assembly Route 2H and duty.,SRC-029/030/033/034
+Shared electrical power / wiring,HW-003/004/005/007/014,Potential common failures,Not demonstrated,"Loss may de-energize safe; shorts, backfeed or shared interface faults can defeat both paths. No quantified beta.",SC; SRS-009
+Shared air / environment,HW-008/010/014,Common cause and dependency,Not demonstrated,"Contamination/blocked exhaust, air-loss pump inhibit, corrosion, temperature and EMC. No independent-failure claim.",SRC-029/033; SRS-009
+Common configuration and maintenance,SW-001/003/005/006; PR-001,Systematic dependencies,Not demonstrated,"Common logic errors, proof-test restoration and false confirmation; no random beta for systematic faults.",SRS-006/012/014/016/019
+Restart and feedback,HW-002/011/012/013/014,No complete channel HFT/type or rates,Not demonstrated,Quantify false permission at restart opportunities and joint state exposure. 100 opportunities/y not 100 safety demands.,SRS-008/012/014/018
+Illustrative CCF | not TOPS,Teaching only,Assumed identical redundant 1oo2 channels; λDU=100 FIT each,Illustration,"β=5% illustrative; λCC=βλDU, no TOPS credit. One common event counted once.",original academic methodology
+CCF example λCC (FIT),Teaching only,5,Illustration,Independent fraction per channel = (1−β) λDU.,Illustrative inputs only
+CCF example PFDavg term,Teaching only,0.0000219,Illustration,Perfect annual proof in hypothetical redundant architecture; not added to TOPS.,Illustrative inputs only
+Core screen <0.01,SRS-018,Pass (screen only),Conditional,Not proof of actual numerical compliance. Unknown aggregate must be < remaining budget.,PFD_PFH
+Complete SIF PFDavg,SRS-018,ND,Not demonstrated,No full result; screen cannot establish SIL.,Data Gaps
+Full SIF PFH,SRS-018,ND,Not demonstrated,Not low-demand acceptance criterion; published values + rate proxy are illustration.,PFD_PFH
+Architecture / HFT / route,SRS-018,Route 1H screen insufficient,Not demonstrated,Route 2H candidate only; exact subsystem scope open.,SRC-029/033; original academic methodology
+Systematic capability,SRS-018,Component SC evidence only,Not demonstrated,"Safety application software/configuration, integration and lifecycle verification unresolved.",SRS/SC
+Response / diagnostics / physical feasibility,SRS-001–009/012/014,5 s commands; 72 s physical safe state,Not demonstrated,STO is not physical stop; valve position is not isolation; no physical tests.,SRS
+Proof and renewal,SRS-019,1 y / 2 y screening only,Not demonstrated,"Coverage, repair/restore, duty and test conditions require application qualification. See V&V for the disposition of all 27 cases.",PR-001; TC-024
+SIF-001 final verdict,SRS-018/019,Conditional required SIL 2,Not demonstrated,Neither achieved SIL nor approval.,TOPS-CALC-001

@@ -1,0 +1,14 @@
+Code,Illustrative calibration,Rule / rationale
+C_A,Minor reversible injury,No lasting injury expected.
+C_B,Severe injury or permanent impairment; single fatality possible,Local corrosive splash/release; one person assumed.
+C_C,Credible several fatalities,Larger exposed group or severe release escalation.
+C_D,Credible many fatalities,Widespread catastrophic exposure; not established.
+F_A,Conditional occupancy <10%,Only if low exposure and correlation with demand justified.
+F_B,Conditional occupancy ≥10% or uncertain/correlated,Base 20% assumed; attended filling.
+P_A,Avoidance demonstrably feasible,"Independent warning, sufficient time, safe escape/intervention evidenced."
+P_B,Avoidance not assured,No credited warning or escape evidence.
+W1,0 ≤ d < 0.1D per year,Very low demand.
+W2,0.1D ≤ d < D per year,Intermediate demand.
+W3,D ≤ d ≤ 10D per year,High demand; above 10D requires reassessment.
+D,1/year (illustrative),Illustrative calibration factor; editable in Risk inputs B2. Not derived from site tolerability.
+Source,academic methodology; SRC-010 Table 2,C: project-specific qualitative categories. F/P/W: adapted published example. Not normative.

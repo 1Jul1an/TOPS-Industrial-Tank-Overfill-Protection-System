@@ -1,0 +1,17 @@
+TOPS | Risk graph scenarios,,,,,,,,,,,
+D (per year),1,Scenario calibration. RG-01 and RG-02 share one aggregate frequency; not additive.,,,,,,,,,
+Case,Scenario,C,F,P,Opportunities/year,Demand/opportunity,Demand/year,W,Graph row,SIL / result,Rationale
+RG-01,HAZ-001 base,C_B,F_B,P_B,100,0.003,0.3,W2,4,2,Base envelope; no credit; one exposed operator; no assured avoidance.
+RG-02,HAZ-002 base,C_B,F_B,P_B,100,0.003,0.3,W2,4,2,Same aggregate envelope as RG-01; not additive.
+RG-03,Low occupancy,C_B,F_A,P_B,100,0.003,0.3,W2,3,1,Requires evidence of rare exposure independent of demand.
+RG-04,Avoidance proven,C_B,F_B,P_A,100,0.003,0.3,W2,3,1,"Requires independent warning, time and escape."
+RG-05,Higher consequence,C_C,F_B,P_B,100,0.003,0.3,W2,5,3,Several fatalities credible if scope expands.
+RG-06,Lower demand,C_B,F_B,P_B,100,0.0005,0.05,W1,4,1,Sensitivity only: 0.05/year.
+RG-07,Higher demand,C_B,F_B,P_B,100,0.02,2,W3,4,3,Sensitivity only: 2/year; high demand.
+RG-08,Combined adverse,C_C,F_B,P_B,100,0.02,2,W3,5,4,Higher severity and frequency.
+RG-09,Catastrophic adverse,C_D,F_B,P_B,100,0.02,2,W3,6,b,Single E/E/PES insufficient; change concept.
+RG-10,Above calibration,C_B,F_B,P_B,100,0.2,20,Reassess,4,Reassess,20/year exceeds calibration; reassess.
+,,,,,,,,,,,
+Calibration sensitivity,D (per year),Demand/year,W,Path,SIL / result,,,,,,
+Lower D,0.3,0.3,W3,4,3,,,,,,
+Higher D,4,0.3,W1,4,1,,,,,,

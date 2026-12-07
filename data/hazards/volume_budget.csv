@@ -1,0 +1,23 @@
+Parameter,Value,Unit,Interpretation
+Nominal volume,10,m³,ASM-03
+Maximum inlet flow,10,m³/h,ASM-04
+Credited outlet flow,0,m³/h,ASM-04
+Normal stop fraction,0.8,%,ASM-05
+HH trip fraction,0.9,%,ASM-05
+Maximum permitted fraction,0.95,%,ASM-05
+Nominal overflow fraction,1,%,ASM-05
+Normal stop volume,8,m³,Calculated
+HH volume,9,m³,Calculated
+Maximum permitted volume,9.5,m³,Calculated
+Nominal overflow volume,10,m³,Calculated
+Net flow,10,m³/h,Calculated
+Normal stop → HH buffer,1,m³,Calculated
+HH → max permitted buffer,0.5,m³,Calculated
+HH → overflow buffer,1,m³,Calculated
+Normal stop → HH time,360,s,Idealized
+HH → max permitted time,180,s,Idealized upper bound; specified response 72 s
+HH → overflow time,360,s,Idealized
+Level error volume,0.1,m³,SRS: static and dynamic detection allowance
+Residual inflow volume,0.05,m³,SRS: residual inflow allowance
+Engineering margin,0.1,m³,SRS: engineering margin
+Available response budget,90,s,90 s available; 72 s response and 18 s reserve

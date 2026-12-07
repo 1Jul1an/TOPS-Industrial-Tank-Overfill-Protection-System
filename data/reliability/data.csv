@@ -1,0 +1,79 @@
+Component data | calculation inputs,,,,,,,,
+Snapshot of TOPS-TRACE-001 Component Data; CAL-D01–04 supplement its published valve data. Sources tab resolves SRC IDs.,,,,,,,,
+,,,,,,,,
+Data ID,Design item,Metric,Value,Unit,Source ID,Location,Conditions / scope,Use
+CD-001,HW-001 / HW-002,λS,7,FIT,SRC-013,§4; declaration §10,"Per switch; SN29500, 40°C; supply/wear excluded",Published / conditional
+CD-002,HW-001 / HW-002,λDD,0,FIT,SRC-013,§4; declaration §10,Per switch; signal evaluation per safety manual,Published / conditional
+CD-003,HW-001 / HW-002,λDU,35,FIT,SRC-013,§4; declaration §10,Per switch; do not add λH/λL to λDU without classification,Published / conditional
+CD-004,HW-001 / HW-002,λH,35,FIT,SRC-013,§4,High output >21 mA; evaluate receiver classification and detect invalid band.,Published / conditional
+CD-005,HW-001 / HW-002,λL,141,FIT,SRC-013,§4,Low output ≤3.6 mA; evaluate receiver classification and detect invalid band.,Published / conditional
+CD-006,HW-001 / HW-002,λAD,0,FIT,SRC-013,§4,Diagnostic failure detected; separate category.,Published / conditional
+CD-007,HW-001 / HW-002,λAU,8,FIT,SRC-013,§4,Diagnostic failure undetected; separate category.,Published / conditional
+CD-008,HW-001 / HW-002,PFDavg,0.0003,1,SRC-013,§4,"1 year, proof coverage 90%, useful life 10 y, MTTR 24 h; source model",Published / conditional
+CD-009,HW-001 / HW-002,PFH,3.5e-8,1/h,SRC-013,§4,"Source model; high/continuous metric, not PFD conversion",Published / conditional
+CD-010,HW-001 / HW-002,SFF lower bound (strict >),60,%,SRC-013,"§4.1, p.6","Manufacturer states SFF >60%; exact SFF not asserted. Type A, HFT 0, SC3; single-channel SIL2 under manual.",Published / conditional
+CD-011,HW-001 / HW-002,Proof coverage test 1,60,%,SRC-013,"§7.2, p.10",Manual test procedure; do not credit without implementation,Published / conditional
+CD-012,HW-001 / HW-002,Proof coverage test 2,96,%,SRC-013,"§7.3, p.11",Wet/dry or removed in original medium; actual installation test needed,Published / conditional
+CD-013,HW-001 / HW-002,Fault reaction,1.5,s,SRC-013,§3,"Manual fault reaction; normal switching ~0.5 s typical SRC-014, not max",Published / conditional
+CD-014,HW-003,PFH,2.32e-10,1/h,SRC-016,pp.34–37,1-/2-channel table; scope per module/channel confirm; TM20 y,Published / conditional
+CD-015,HW-003,PFD,0.0000199,1,SRC-016,pp.34–37,"Same as above; SIL3 data row, not achieved; no raw rates provided",Published / conditional
+CD-016,HW-004,CPU PFH,4.74e-10,1/h,SRC-015,p.48,CPU 2-channel; TM20 y; source conditions,Published / conditional
+CD-017,HW-004,CPU PFD,0.00004,1,SRC-015,p.48,CPU 2-channel; use applicable source model,Published / conditional
+CD-018,HW-004,Expansion PFH,2.79e-11,1/h,SRC-015,p.48,Right expansion interface; count once if applicable,Published / conditional
+CD-019,HW-004,Expansion PFD,0.00000218,1,SRC-015,p.48,Right expansion interface; count once if applicable,Published / conditional
+CD-020,HW-004,DI 1-channel PFH,3.85e-9,1/h,SRC-015,p.48,Candidate feedback/request channel row; SIL2; application-specific use assumed in CALC,Published / conditional
+CD-021,HW-004,DI 1-channel PFD,0.000338,1,SRC-015,p.48,Per applicable input row; not sum without scope confirmation,Published / conditional
+CD-022,HW-004,DI 2-channel PFH,7.95e-11,1/h,SRC-015,p.48,Alternative SIL3 row; no simultaneous credit,Published / conditional
+CD-023,HW-004,DI 2-channel PFD,0.0000069,1,SRC-015,p.48,Alternative row; alternative configuration; not credited,Published / conditional
+CD-024,HW-005,DO 2-channel reduced detection PFH,4.87e-9,1/h,SRC-015,p.48,Candidate conservative table row; SIL3; compatibility requires physical qualification,Published / conditional
+CD-025,HW-005,DO 2-channel reduced detection PFD,0.000206,1,SRC-015,p.48,Same candidate row; not add full-detection alternative,Published / conditional
+CD-026,HW-007,DO 1-channel reduced detection PFH,2.45e-9,1/h,SRC-015,p.48,Candidate row; SIL2; load and fault detection require physical qualification,Published / conditional
+CD-027,HW-007,DO 1-channel reduced detection PFD,0.000104,1,SRC-015,p.48,Same row; not add alternative,Published / conditional
+CD-028,HW-006,STO PFH,2.68e-9,1/h,SRC-021,pp.196–198,"R0 dual STO, T1=20 y; Type A HFT1 SFF99.8%, SIL3",Published / conditional
+CD-029,HW-006,STO PFD,0.0000028,1,SRC-021,pp.196–198,Same scope; torque removal only; not motor/pump or coast,Published / conditional
+CD-030,HW-006,STO response max,5,ms,SRC-021,STO technical data,Not stop time; channel mismatch detection ~200 ms + reaction,Published / conditional
+CD-042,HW-008,λSD,0,FIT,SRC-033,p.24 Table 2,"0331, DTT; clean filtered air; no PVST credit",Published / conditional
+CD-043,HW-008,λSU,50,FIT,SRC-033,p.24 Table 2,"0331, DTT; clean filtered air; no PVST credit",Published / conditional
+CD-044,HW-008,λDD,0,FIT,SRC-033,p.24 Table 2,"0331, DTT; clean filtered air; no PVST credit",Published / conditional
+CD-045,HW-008,λDU,77,FIT,SRC-033,p.24 Table 2,"0331, DTT; clean filtered air; no PVST credit",Published / conditional
+CD-046,HW-008,Useful life,10,y,SRC-033,p.38,"At 40°C, clean air and stated use; not renewal interval",Published / conditional
+CD-047,HW-010,λSD,0,FIT,SRC-029,p.11 Table 3,"Static >200 h, clean, SSI2, tight shutoff, no PVST",Published / conditional
+CD-048,HW-010,λSU,85,FIT,SRC-029,p.11 Table 3,"Static >200 h, clean, SSI2, tight shutoff, no PVST",Published / conditional
+CD-049,HW-010,λDD,0,FIT,SRC-029,p.11 Table 3,"Static >200 h, clean, SSI2, tight shutoff, no PVST",Published / conditional
+CD-050,HW-010,λDU,433,FIT,SRC-029,p.11 Table 3,"Static >200 h, clean, SSI2, tight shutoff, no PVST",Published / conditional
+CD-051,HW-010,λDU,784,FIT,SRC-029,p.11 Table 3,"Static severe, tight shutoff",Published / conditional
+CD-052,HW-010,λSU,91,FIT,SRC-029,p.12 Table 4,Dynamic clean/severe; moves at least once/200 h,Published / conditional
+CD-053,HW-010,λDU,424,FIT,SRC-029,p.12 Table 4,Dynamic clean tight shutoff,Published / conditional
+CD-054,HW-010,λDU,791,FIT,SRC-029,p.12 Table 4,Dynamic severe tight shutoff,Published / conditional
+CD-055,HW-010,λDU,148,FIT,SRC-029,p.11 Table 3,Static clean full-stroke ONLY; excluded for isolation,Screened only
+CD-056,HW-010,Residual λDU,368,FIT,SRC-029,p.22 Table 8,Static clean after specified proof test,Published / conditional
+CD-057,HW-010,Residual λDU,713,FIT,SRC-029,p.22 Table 8,Static severe after specified proof test,Published / conditional
+CD-058,HW-010,Residual λDU,385,FIT,SRC-029,p.22 Table 9,Dynamic clean after specified proof test,Published / conditional
+CD-059,HW-010,Residual λDU,751,FIT,SRC-029,p.22 Table 9,Dynamic severe after specified proof test,Published / conditional
+CD-060,HW-010,Proof coverage,15,%,SRC-029,p.22 Table 8,"Static clean tight shutoff; severe 9%; dynamic clean 9%, severe 5%; procedure required",Published / conditional
+CD-061,HW-010,Useful life,15,y,SRC-029,p.20 Appendix A,Approximate; not full restoration interval,Published / conditional
+CD-062,HW-010,HFT (Route 2H),0,1,SRC-030,p.1,"Type A, SIL2 architectural capability, SC3; exact configuration conditions apply",Published / conditional
+CD-063,HW-012,B10D,20000000,operations,SRC-038,Product data,NC contacts only; no assumed FIT; mounting/operation count unverified,Conditional feedback
+CD-064,HW-013 (screened only),λSD,1240,FIT,SRC-039,"pp.5–6, A1 BA/BB",Not qualified for TOPS 72 s deadline; no credit; flow device not qualified for this application,Screened only
+CD-065,HW-013 (screened only),λSU,1528,FIT,SRC-039,"pp.5–6, A1 BA/BB",Not qualified for TOPS 72 s deadline; no credit; flow device not qualified for this application,Screened only
+CD-066,HW-013 (screened only),λDD,1647,FIT,SRC-039,"pp.5–6, A1 BA/BB",Not qualified for TOPS 72 s deadline; no credit; flow device not qualified for this application,Screened only
+CD-067,HW-013 (screened only),λDU,132,FIT,SRC-039,"pp.5–6, A1 BA/BB",Not qualified for TOPS 72 s deadline; no credit; flow device not qualified for this application,Screened only
+CD-068,HW-013 (screened only),PFDavg,0.00058,1,SRC-039,"pp.5–6, A1 BA/BB",Not qualified for TOPS 72 s deadline; no credit; flow device not qualified for this application,Screened only
+CD-069,HW-013 (screened only),Process safety time,50,h,SRC-039,"pp.5–6, A1 BA/BB",Not qualified for TOPS 72 s deadline; no credit; flow device not qualified for this application,Screened only
+CD-070,HW-011,PFD,0.000204,1,SRC-040,p.48 §8.1,1MM safe-encoder mode; TM20 y; encoder excluded; exact mode not qualified,Conditional feedback
+CD-071,HW-011,PFH,2.35e-9,1/h,SRC-040,p.48 §8.1,1MM safe-encoder mode; TM20 y; encoder excluded; exact mode not qualified,Conditional feedback
+CD-072,HW-014,λS,0,FIT,SRC-041,p.7 §4.1,VEGABAR 82 SIL process pressure; T1 1 y for PFD; HFT0 Type B SC3; application and timing unverified,Conditional feedback
+CD-073,HW-014,λDD,1121,FIT,SRC-041,p.7 §4.1,VEGABAR 82 SIL process pressure; T1 1 y for PFD; HFT0 Type B SC3; application and timing unverified,Conditional feedback
+CD-074,HW-014,λDU,44,FIT,SRC-041,p.7 §4.1,VEGABAR 82 SIL process pressure; T1 1 y for PFD; HFT0 Type B SC3; application and timing unverified,Conditional feedback
+CD-075,HW-014,PFDavg,0.00037,1,SRC-041,p.7 §4.1,VEGABAR 82 SIL process pressure; T1 1 y for PFD; HFT0 Type B SC3; application and timing unverified,Conditional feedback
+CD-076,HW-014,PFH,4.4e-8,1/h,SRC-041,p.7 §4.1,VEGABAR 82 SIL process pressure; T1 1 y for PFD; HFT0 Type B SC3; application and timing unverified,Conditional feedback
+CD-077,HW-014,Proof coverage test 1,52,%,SRC-041,p.7 §4.1,VEGABAR 82 SIL process pressure; T1 1 y for PFD; HFT0 Type B SC3; application and timing unverified,Conditional feedback
+CD-078,HW-014,Proof coverage test 2,95,%,SRC-041,p.7 §4.1,VEGABAR 82 SIL process pressure; T1 1 y for PFD; HFT0 Type B SC3; application and timing unverified,Conditional feedback
+CAL-D01,HW-010,Static severe λSU,85,FIT,SRC-029,p.11 Table 3,"Static severe, SSI2; confirmed in source text 2026-12-05",Published / conditional
+CAL-D02,HW-010,Static severe proof coverage,9,%,SRC-029,p.22 Table 8,Rounded; no PVST,Published / conditional
+CAL-D03,HW-010,Dynamic clean proof coverage,9,%,SRC-029,p.22 Table 9,Rounded; no PVST,Published / conditional
+CAL-D04,HW-010,Dynamic severe proof coverage,5,%,SRC-029,p.22 Table 9,Rounded; no PVST,Published / conditional
+CAL-D05,HW-001/002,Published model PTC,90,%,SRC-013,p.7 §4.3,Published model only; actual procedure not demonstrated,Published / conditional
+CAL-D06,HW-001/002,Published model useful life,10,y,SRC-013,p.7 §4.3,Published model residual DU horizon,Published / conditional
+CAL-D07,HW-001/002,Published model MTTR,24,h,SRC-013,p.7 §4.3,Published model only; actual repair unconfirmed,Published / conditional
+CAL-D08,HW-001/002,Published model proof interval,1,y,SRC-013,p.6–7 §4.1/4.3,Annual published PFD case,Published / conditional

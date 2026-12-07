@@ -1,0 +1,77 @@
+{
+  "execution_utc": "2026-12-05T15:58:42.516868+00:00",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "commands": [
+    {
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "-m",
+        "coverage",
+        "--version"
+      ],
+      "exit_code": 0,
+      "output": "coverage_version.txt"
+    },
+    {
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "-m",
+        "coverage",
+        "erase"
+      ],
+      "exit_code": 0,
+      "output": "coverage_erase.txt"
+    },
+    {
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "-m",
+        "coverage",
+        "run",
+        "--branch",
+        "--source=controller,plant",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "output": "test_output.txt"
+    },
+    {
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "-m",
+        "coverage",
+        "report",
+        "-m"
+      ],
+      "exit_code": 0,
+      "output": "coverage.txt"
+    },
+    {
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "-m",
+        "coverage",
+        "json",
+        "-o",
+        "evidence/coverage.json"
+      ],
+      "exit_code": 0,
+      "output": "coverage_json_output.txt"
+    },
+    {
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "demo.py"
+      ],
+      "exit_code": 0,
+      "output": "demo_output.txt"
+    }
+  ],
+  "finished_utc": "2026-12-05T15:58:51.090181+00:00"
+}

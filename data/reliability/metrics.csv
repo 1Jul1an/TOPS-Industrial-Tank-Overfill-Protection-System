@@ -1,0 +1,16 @@
+Safe failure fraction and diagnostic coverage,,,,,,,,
+SFF=(λS+λDD)/(λS+λDD+λDU); DC=λDD/(λDD+λDU). Rates in FIT. ND = not derivable. PTC is not DC.,,,,,,,,
+,,,,,,,,
+Component / case,Design ID,λS (FIT),λDD (FIT),λDU (FIT),SFF,DC,Source,Classification / limitation
+VEGASWING | classified subset,HW-001/002,7,0,35,0.16666666666666666,0,SRC-013 §4.1,Subset only; high/low and diagnostic categories excluded. Not certified SFF/DC.
+VEGASWING | conditional fault classification,HW-001/002,7,176,35,0.8394495412844036,0.8341232227488151,SRC-013 §§4.1/4.3,Illustrative H/L as detected dangerous; requires timely valid receiver trip. Not credited in PFD. Manufacturer SFF >60%; ISO 13849 DC 83% informational.
+Pilot 0331-C,HW-008,50,0,77,0.3937007874015748,0,SRC-033 p.24,"DTT, clean filtered air, no PVST. Type A HFT0."
+Valve static clean,HW-010,85,0,433,0.1640926640926641,0,SRC-029 Table 3,"Tight shutoff, SSI2, static >200 h. No PVST."
+Valve static severe,HW-010,85,0,784,0.09781357882623705,0,SRC-029 Table 3,"Tight shutoff, SSI2, static >200 h. No PVST."
+Valve dynamic clean,HW-010,91,0,424,0.1766990291262136,0,SRC-029 Table 4,Movement at least once/200 h; no PVST.
+Valve dynamic severe,HW-010,91,0,791,0.10317460317460317,0,SRC-029 Table 4,Movement at least once/200 h; no PVST.
+Pilot + static clean valve,HW-008/010,135,0,510,0.20930232558139536,0,Known classified categories,Not whole final element. Route 1H SIL2 not supported at HFT0 by this screen.
+VEGABAR 82 | pressure candidate,HW-014,0,1121,44,0.9622317596566523,0.9622317596566523,SRC-041 p.7,Pressure device only; Type B HFT0 SC3; application not qualified.
+Pilz AI/CPU/DI/DO,HW-003/004/005/007,ND,ND,ND,ND,ND,SRC-015/016,Published subsystem metrics only; no raw split. SFF/DC not derivable.
+ABB R0 dual STO,HW-006,ND,ND,ND,ND,ND,SRC-021 pp.196–198,"Published SFF 99.8%, Type A HFT1; DC and raw rates not derivable."
+Feedback chain,HW-011/012/013,ND,ND,ND,ND,ND,SRC-038/039/040,Module-only/B10D/screened flow; no applicable chain SFF/DC.

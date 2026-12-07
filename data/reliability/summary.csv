@@ -1,0 +1,31 @@
+TOPS | Safety calculations,,
+Calculation workbook · conceptual safety architecture,,
+,,
+Parameter / record,Value,Basis / interpretation
+Document,TOPS-CALC-001,2026-12-07; conditional academic model
+Project team,TOPS project team,Conceptual safety engineering case study
+Calculation scope,Conditional SIF model,"Route 2H, component data, residual and dependency bounds"
+Inputs,"SRS, Safety Concept, architecture, TRACE, SW and V&V","SIF-001; SRS-018/019; TC-023 assessed, no full pass"
+Hours/year,8760,Calendar convention
+FIT conversion,1e-9,1 FIT = 10^-9 /h
+Proof interval (y),1,ASM-014; annual partial proof
+Renewal interval (y),2,ASM-014; assumed complete restoration
+PFD ceiling,0.01,SRS-018; strict <0.01 for entire SIF
+Demand frequency (/y),0.3,ASM-10; conditional low demand
+Hypothetical β,0.05,Teaching illustration only; never used in TOPS subtotal
+Known core PFD screen,0.004857999,Mixed source conditions; not whole-SIF estimate
+Residual budget,0.005142001,Available arithmetic headroom for missing contributions; not accepted risk
+Pilot + valve,0.004183119,project screen; see Sensitivity
+Known core PFH screen,5.557339e-7,Arithmetic only; source-specific PFH plus 1oo1 DU-rate approximations
+Whole SIF modeled PFDavg,0.009681699,"See SIF_Model; conditional bounds, not field evidence"
+SIL 2 verdict,Numerical model conditional pass,"Architecture and systematic applicability not demonstrated; TC-023 assessed, not passed"
+Interpretation,No BPCS/operator or redundancy credit,No missing terms set to zero; source data and scenario bounds separated
+Document history,See Project and Lifecycle Register,2026-12-07
+,,
+,,
+,,
+,,
+Residual scenario bounds,0.002538,Assumptions only; sum of additional residual and dependency terms
+Model margin,0.000318301,Strict PFD ceiling minus modeled result
+Equal per-class bound limit,0.0003030501666666667,If all other inputs fixed; six classes
+Reference,SIF_Model / SIF_Sensitivity / Route2H,Conditional assessment and core comparison

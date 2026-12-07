@@ -1,0 +1,6 @@
+Normal start: t=2s, volume=7.899000 m³, pump=True, valve=True
+BPCS stop: t=39s, level=80.01778%, RUN=False, OPEN=False
+Physical state in model: safe=True
+HH override: Tripped, RUN=False, OPEN=False, latch=True
+Modeled safe=True, volume=9.016667 m³
+Latent stuck-dry HH: RUN=True, fault=False, volume=9.512222 m³ (unsafe)

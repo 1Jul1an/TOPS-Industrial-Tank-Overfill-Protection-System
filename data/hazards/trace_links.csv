@@ -1,0 +1,8 @@
+HAZ,SG,SIF,Integrity disposition
+HAZ-001,SG-001,SIF-001,Conditional SIL 2
+HAZ-002,SG-001,SIF-001,Conditional SIL 2
+HAZ-001,SG-002,SIF-001,Within SIF-001 integrity target
+HAZ-002,SG-002,SIF-001,Within SIF-001 integrity target
+HAZ-003,SG-003,No SIF allocated,Separate assessment needed
+HAZ-005,SG-003,No SIF allocated,Separate assessment needed
+HAZ-004,SG-004,No SIF allocated,Separate assessment needed

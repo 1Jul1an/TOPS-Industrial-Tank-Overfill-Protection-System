@@ -1,0 +1,13 @@
+Route 2H and systematic integrity,,,,
+"IEC 61508-2:2010 §7.4.4.3; IEC 61511-1:2016/COR1 Table 6. Academic assessment, not an installed-system certificate.",,,,
+,,,,
+Subsystem,HFT / type,Evidence,Conditional conclusion,Limitation
+HH/restart detection,0 each; Type A,"SRC-013 SC3, SFF >60%; single-channel SIL2 under manual",Candidate SIL2 per existing device evidence (Route 1H); no redundant HH credit,"Valid 8/16 mA decoding, geometry, proof, environment and response required."
+Logic / analog / digital I/O,System HFT0; internal architectures per vendor,SRC-015/016/040 certified safety data rows,Conditional on listed safety configuration; no invented Type B DC or SC,Use exact vendor manual and application restrictions; 4AI/DI scope and 1MM encoder unresolved.
+Pump STO,STO HFT1; complete pump path HFT0,"SRC-021 dual STO SIL3, SFF99.8%",STO candidate; torque removal only,Motor/pump/hydraulic endpoint and feedback not certified by STO evidence.
+0331 pilot,0; Type A,SRC-034 C001 rev2.0 2024-04-19; SC3; Route 2H SIL2 HFT0,Confirmed device family evidence,"DTT, clean air, useful life, configuration and source conditions."
+2031 diaphragm valve,0; Type A,SRC-030 C008 rev2.0 2024-04-19; SC3; Route 2H SIL2 HFT0,"Confirmed device family evidence; tight shutoff data 433/784 static, 424/791 dynamic FIT","SSI2, service/duty, NaOH compatibility, pressure, size, fail-close and renewal."
+Pilot + valve assembly,0; series success,Both Type A Route 2H; manufacturer manual §3.5.2,HFT requirement met in low-demand case if all elements suitable; no need to meet Route 1H SFF threshold,"Assembly vent, tubing, wiring and actual conditions remain assumptions; no assembly certificate."
+Feedback and energy,0 conservative; type varies,SRC-038–041; pressure Type B SC3 DC96.22% per classified data; others partial,Numerical residual bounds only; no claim all routes established,"Flow/encoder/position suitability, diagnostic timing, actual wiring and SC/HFT not established."
+Overall SIF,0; both STOP and CLOSE required,IEC 61511 Table 6 and Route 2H low demand HFT0,No HFT objection in principle; Route 2H data condition applies to entire relevant element,At high demand HFT1 needed; no use of SIL2 low-demand model there.
+Systematic capability,SC not a PFD quantity,"Valve/pilot SC3; VEGA SC3; Pilz/ABB published capability; HARA/SRS/TRACE, PLAN, 16 lifecycle records, 23 tests",Academic lifecycle supports systematic fault avoidance; no deployment SC claim,"Python simulation not validated safety PLC program; exact configuration, integration and manual compliance unresolved."

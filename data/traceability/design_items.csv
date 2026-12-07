@@ -1,0 +1,24 @@
+Design ID,Item,Design description,Status / limitation,Source / planned evidence
+HW-001,HH point switch,VEGASWING 63 SIL 8/16 mA; nominal 90%; latest wet ≤90.5%,Candidate; calibration and recognition delay open,SRC-013/014; TC-002/003/020/022/024
+HW-002,Restart point switch,Independent VEGASWING 63; nominal 79%; dry upper bound <80%,Candidate; not redundant HH channel,SRC-013/014; TC-011/012/017/024
+HW-003,Safe analog acquisition,PNOZ m EF 4AI 772160; two level codes plus candidate flow/air feedback inputs,Candidate; four inputs at most; final feedback acquisition not qualified,"SRC-016; code bands, timing, input count and configuration"
+HW-004,Safety logic,"PNOZ m B0 (772100), safety configuration, independent of BPCS",Conceptual configuration; installation details require qualification,"SRC-015/026; configuration, timing and systematic review"
+HW-005,Safe output to pump,Two safety semiconductor channels to drive STO A/B,Candidate; compatibility and fault detection open,"SRC-015/021; output pulses, shorts and feedback"
+HW-006,Pump torque removal,"ABB ACS580-01 R0, historical reference ACS580-01-02A6-4, dual STO",Candidate; actual motor/drive sizing and revision open,SRC-021; STO and coast/backdrive verification
+HW-007,Safe output to pilot,One deenergize-to-trip safety output to Bürkert 0331; no energization on fault,"Candidate; output load, short and suppression compatibility open",SRC-015/033–036
+HW-008,Pneumatic pilot,"Bürkert 0331-C, 3/2, 24 V DC, article 41183 candidate; P blocked and A vented on deenergization",Route 2H component basis; exact certificate and sizing open,SRC-033–036
+HW-010,Integral isolation valve,Bürkert 2031 CFA normally closed spring-return diaphragm valve; example article 20146789 DN50,Route 2H component basis; tight shutoff data; duty/chemistry/sizing unverified,SRC-029–032; TC-022/023/024
+HW-011,Pump stopped evidence,Independent standstill monitoring; Pilz 1MM + compatible encoder candidate,"Not qualified; encoder, response, PFD and coast/backdrive open",SRC-025/040; TC-008/009/022
+HW-012,Valve position evidence,Independent closed-position sensing; ZR235-02Z-ST candidate,"Not qualified; positive coupling, short diagnostics, duty and data open",SRC-038; TC-008/009/022
+HW-013,Inflow evidence,Independent qualified low-flow evidence required; Promag P300 screened,Not qualified by 50 h source process safety time; threshold/dwell and leakage open,SRC-039; TC-008/009/022
+HW-014,Energy and wiring,"Segregated protected 24 VDC, dry filtered instrument air, actuator air-loss monitoring; both paths trip",VEGABAR 82 pressure candidate; shared dependencies and latency open,TC-010/021/022/023
+HW-015,BPCS and local requests,"Independent normal level/control, RUN/OPEN requests, deliberate start/reset/stop/status",No independent risk reduction credit,Interface priority and no backfeed review
+SW-001,Input validation,"Decode dry/wet or invalid, age, contradictory order, feedback and energy flags",Discrete model; no stuck-valid-code detection claim,TC-005/006/007/008
+SW-003,"State, priority and restart guards",Deterministic state/latch; fault and stop priority; fresh reset/start; both valid dry; isolation and restoration,Simulation design; SW-002 and SW-004 merged,TC-001–004/009–018
+SW-005,Output and status,"STOP/CLOSE intent, permission, status; safe defaults",Simulation design,TC-004/010/015/019/020
+SW-006,Shutdown supervision,"Physical feedback validity, stop deadline, no-sustained-flow evidence",Simulation design; abstract feedback only,TC-008/009/020/022
+SW-007,Virtual clock and plant oracle,"Deterministic time; model true volume, independent switch states, feedback/energy; no exact level to SIS",Simulation design; fault injection can separate oracle from sensor code,TC-001–020
+PR-001,Proof test / maintenance,"Isolate; wet/dry and current fault tests; both shutdown paths, leakage and feedback; restore. Valve tight-shutoff test coverage limited.",1 y proof and 2 y complete renewal screening only,SRC-013/029/033/035; TC-024
+PR-002,Containment / exposure,"Drain/flush and isolate retained liquid; compatible wetted materials, containment and PPE assessment","Separate process constraint, no SIL allocation",TC-025/026
+PR-003,Hydraulic / downstream,"Review pressure surge, deadhead, coast, leakage/siphon and downstream starvation","Separate process constraint, no SIL allocation",TC-022/027
+PR-004,Integrity and validation,"Confirm mode, source applicability, proof interval, architecture and systematic capability",Conditional integrity analysis in CALC; application qualification remains necessary,TC-017/021–024

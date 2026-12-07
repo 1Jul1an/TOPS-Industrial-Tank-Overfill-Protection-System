@@ -1,0 +1,62 @@
+test_TC001_normal_filling (test_tops.TOPSTests.test_TC001_normal_filling) ... test_TC001_normal_filling: Lower wet at 79.01778%: RUN; BPCS stop at 80.01778%; 89.99% RUN without BPCS stop; lower wet denies new start.
+ok
+test_TC002_HH_equality_latch (test_tops.TOPSTests.test_TC002_HH_equality_latch) ... test_TC002_HH_equality_latch: 89.99% dry; 90.00% wet; STOP/CLOSE at recognition (0 s); latch remains after both dry.
+ok
+test_TC003_above_HH (test_tops.TOPSTests.test_TC003_above_HH) ... test_TC003_above_HH: 90.01%: HH wet, both safe commands at 0 s.
+ok
+test_TC004_priority (test_tops.TOPSTests.test_TC004_priority) ... test_TC004_priority: 7 scans with concurrent BPCS/manual RUN/OPEN requests: 0 unsafe output scans.
+ok
+test_TC005_current_boundaries_and_faults (test_tops.TOPSTests.test_TC005_current_boundaries_and_faults) ... test_TC005_current_boundaries_and_faults: 10 inclusive/adjacent current cases; 22 invalid channel injections: fault and latched STOP/CLOSE in same scan.
+ok
+test_TC006_age_contradiction_and_stuck (test_tops.TOPSTests.test_TC006_age_contradiction_and_stuck) ... test_TC006_age_contradiction_and_stuck: Age 2 s valid; 2.001 s stale; HH wet/lower dry faults. Fresh stuck-dry HH leaves RUN at 9.512222 m³ >9.5: expected unsafe outcome, not detection.
+ok
+test_TC007_diagnosed_faults (test_tops.TOPSTests.test_TC007_diagnosed_faults) ... test_TC007_diagnosed_faults: 4 abstract diagnosed fault sources + contradiction: immediate trip; clearing flag does not unlatch. No physical detectability credit.
+ok
+test_TC008_feedback (test_tops.TOPSTests.test_TC008_feedback) ... test_TC008_feedback: Valid running feedback accepted. 6 invalid feedback variants fault and inhibit reset; unconfirmed status visible.
+ok
+test_TC009_deadline (test_tops.TOPSTests.test_TC009_deadline) ... test_TC009_deadline: Late confirmation alone retains failure latch; valid reset after confirmed isolation clears it without starting.
+test_TC009_deadline: Each of three missing confirmations: no timeout at 71.999 s, failed at 72 s, reset blocked. All confirmed at 72 s accepted.
+ok
+test_TC010_energy_and_restore (test_tops.TOPSTests.test_TC010_energy_and_restore) ... test_TC010_energy_and_restore: SIS/drive/air loss each produces both safe intents and modeled safe state by 6 s; restoration with held commands blocked. Independent no-scan SIS power-loss case safe at 6 s; reboot with held requests inhibited.
+ok
+test_TC011_reset_latch (test_tops.TOPSTests.test_TC011_reset_latch) ... test_TC011_reset_latch: Cleared HH alone leaves latch set; fresh reset with healthy dry/isolation guards clears only latch.
+ok
+test_TC012_reset_guards (test_tops.TOPSTests.test_TC012_reset_guards) ... test_TC012_reset_guards: 78.99% reset accepted, 79/79.01/80% denied; 25 independent false/unknown guards deny reset.
+ok
+test_TC013_held_simultaneous (test_tops.TOPSTests.test_TC013_held_simultaneous) ... test_TC013_held_simultaneous: Unknown request state does not establish release of start/reset.
+test_TC013_held_simultaneous: Held boot commands rejected; simultaneous reset/start clears latch only; held start rejected; release + fresh start succeeds.
+ok
+test_TC014_separate_start (test_tops.TOPSTests.test_TC014_separate_start) ... test_TC014_separate_start: Ready fresh start succeeds at 78.99%; denied at 79/80% and five unhealthy/unknown guard cases.
+ok
+test_TC015_stop_priority (test_tops.TOPSTests.test_TC015_stop_priority) ... test_TC015_stop_priority: BPCS/manual STOP dominates simultaneous start; held start remains denied; fresh manual start works only with permission.
+ok
+test_TC016_maintenance (test_tops.TOPSTests.test_TC016_maintenance) ... test_TC016_maintenance: Maintenance entry stops; test permission denied before isolation or without managed energy; isolated managed test permitted; no filling/reset in bypass.
+ok
+test_TC017_dry_bound (test_tops.TOPSTests.test_TC017_dry_bound) ... test_TC017_dry_bound: Documented upper bound 79.5/79.999% accepted; 80%, unknown, nonfinite and negative denied. Actual hysteresis/installation not validated.
+ok
+test_TC018_restoration (test_tops.TOPSTests.test_TC018_restoration) ... test_TC018_restoration: Six incomplete restoration/proof states deny reset; after restoration, reset clears only latch; new start required.
+ok
+test_TC019_status (test_tops.TOPSTests.test_TC019_status) ... test_TC019_status: Concurrent flags visible in same scan; timeout visible at 72 s; indication loss yields no status; restored status current; ACK never clears trip.
+ok
+test_TC020_budget (test_tops.TOPSTests.test_TC020_budget) ... test_TC020_budget: Boundary: recognition 9.100000 m³ / 18s; output 5s; physical 72s; tail 0.050; final 9.350000 m³; PASS.
+test_TC020_budget: Over-budget recognition_delay=19: recognition=9.102778, lag=19, command=5, physical=72, tail=0.05, final=9.352778; expected REJECT.
+test_TC020_budget: Over-budget command_delay=6: recognition=9.100000, lag=18, command=6, physical=73, tail=0.05, final=9.352778; expected REJECT.
+test_TC020_budget: Over-budget valve_delay=68: recognition=9.100000, lag=18, command=5, physical=73, tail=0.05, final=9.352778; expected REJECT.
+test_TC020_budget: Over-budget tail=0.051: recognition=9.100000, lag=18, command=5, physical=72, tail=0.051, final=9.351000; expected REJECT.
+test_TC020_budget: Over-budget flow_m3h=20: recognition=9.150000, lag=18, command=5, physical=72, tail=0.05, final=9.600000; expected REJECT.
+test_TC020_budget: Low-flow late recognition: 19s at 9.055278 m³, rejected independently of volume; 6s command with 72s endpoint and 90.51% transition rejected.
+ok
+test_TC021_energy_and_path_faults_model (test_tops.TOPSTests.test_TC021_energy_and_path_faults_model) ... test_TC021_energy_and_path_faults_model: pump_failed: physical unsafe at deadline, final 9.690000 m³; failure flagged.
+test_TC021_energy_and_path_faults_model: valve_failed: physical unsafe at deadline, final 9.690000 m³; failure flagged.
+test_TC021_energy_and_path_faults_model: forced_flow: physical unsafe at deadline, final 9.690000 m³; failure flagged.
+test_TC021_energy_and_path_faults_model: Loss of SIS power without execution: local de-energized paths reach modeled safe state. Actual independence not verified.
+ok
+test_TC022_misleading_feedback_model (test_tops.TOPSTests.test_TC022_misleading_feedback_model) ... test_TC022_misleading_feedback_model: False all-safe feedback masks failed valve; controller timeout absent, oracle unsafe at 9.690000 m³. Expected limitation.
+ok
+test_TC024_proof_interlocks_model (test_tops.TOPSTests.test_TC024_proof_interlocks_model) ... test_TC024_proof_interlocks_model: Proof disablement permission only when isolated/managed; failed proof and incomplete restoration block filling. No proof coverage measured.
+ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.113s
+
+OK

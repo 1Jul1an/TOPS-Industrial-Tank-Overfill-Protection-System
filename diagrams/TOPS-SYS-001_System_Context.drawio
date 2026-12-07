@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="tops-context" name="System context">
+    <mxGraphModel dx="1320" dy="900" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1320" pageHeight="900">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="TOPS | System context" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=26;fontColor=#263F49;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="20" width="1260" height="40"/>
+        </mxCell>
+        <mxCell id="metadata" value="TOPS | Conceptual design and simulation" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=14;fontColor=#263F49;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="62" width="1260" height="60"/>
+        </mxCell>
+        <mxCell id="euc" value="Equipment under control (EUC)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=16;fontColor=#263F49;fontStyle=1;strokeWidth=1.5;fillColor=#F5F7F7;strokeColor=#85959B;spacing=8;dashed=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="137" width="905" height="172"/>
+        </mxCell>
+        <mxCell id="bpcs" value="Basic process control system (BPCS)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=16;fontColor=#263F49;fontStyle=1;strokeWidth=1.5;fillColor=#EDF3F9;strokeColor=#4976A1;spacing=8;dashed=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="180" y="392" width="410" height="238"/>
+        </mxCell>
+        <mxCell id="sis" value="Safety instrumented system (SIS)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=16;fontColor=#263F49;fontStyle=1;strokeWidth=1.5;fillColor=#EAF5EF;strokeColor=#397A60;spacing=8;dashed=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="690" y="392" width="410" height="238"/>
+        </mxCell>
+        <mxCell id="supply" value="Liquid&lt;br&gt;supply" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#263F49;fontStyle=0;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#687B83;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="25" y="195" width="130" height="68"/>
+        </mxCell>
+        <mxCell id="act" value="Inlet final elements&lt;br&gt;Pump → isolation valve" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#263F49;fontStyle=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#687B83;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="215" y="186" width="240" height="86"/>
+        </mxCell>
+        <mxCell id="tank" value="Atmospheric tank&lt;br&gt;NaOH 1 mol/L | 10 m³&lt;br&gt;80% normal · 90% HH&lt;br&gt;95% max · 100% overflow" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#263F49;fontStyle=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#687B83;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="560" y="176" width="253" height="112"/>
+        </mxCell>
+        <mxCell id="outlet" value="Controlled&lt;br&gt;outlet" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#263F49;fontStyle=0;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#687B83;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="920" y="195" width="150" height="68"/>
+        </mxCell>
+        <mxCell id="down" value="Downstream&lt;br&gt;process" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#263F49;fontStyle=0;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#687B83;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1130" y="195" width="160" height="68"/>
+        </mxCell>
+        <mxCell id="lt" value="Normal level transmitter" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#263F49;fontStyle=0;strokeWidth=1.5;fillColor=#DCE9F6;strokeColor=#4976A1;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="220" y="441" width="330" height="50"/>
+        </mxCell>
+        <mxCell id="ctrl" value="BPCS logic" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#263F49;fontStyle=0;strokeWidth=1.5;fillColor=#DCE9F6;strokeColor=#4976A1;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="220" y="542" width="330" height="50"/>
+        </mxCell>
+        <mxCell id="hh" value="Separate HH sensing" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#263F49;fontStyle=0;strokeWidth=1.5;fillColor=#DCEFE5;strokeColor=#397A60;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="730" y="441" width="330" height="50"/>
+        </mxCell>
+        <mxCell id="logic" value="Safety logic solver" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#263F49;fontStyle=0;strokeWidth=1.5;fillColor=#DCEFE5;strokeColor=#397A60;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="730" y="542" width="330" height="50"/>
+        </mxCell>
+        <mxCell id="operator" value="Operator&lt;br&gt;Start / stop / reset / status" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#263F49;fontStyle=0;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#687B83;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="225" y="710" width="345" height="70"/>
+        </mxCell>
+        <mxCell id="energy" value="External energy supply&lt;br&gt;Control, SIS and final elements" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#263F49;fontStyle=0;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#687B83;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="750" y="710" width="345" height="70"/>
+        </mxCell>
+        <mxCell id="flow1" value="" edge="1" parent="1" source="supply" target="act" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#687B83;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="flow2" value="" edge="1" parent="1" source="act" target="tank" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#687B83;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.4732;entryPerimeter=1;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="label_flow2" value="IF-01 flow" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=none;fontSize=12;fontColor=#687B83;">
+          <mxGeometry as="geometry" x="473.5" y="206.0" width="69" height="20"/>
+        </mxCell>
+        <mxCell id="flow3" value="" edge="1" parent="1" source="tank" target="outlet" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#687B83;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.4732;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="flow4" value="" edge="1" parent="1" source="outlet" target="down" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#687B83;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="level1" value="" edge="1" parent="1" source="tank" target="lt" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#4976A1;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.2767;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="630" y="337"/>
+              <mxPoint x="385" y="337"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_level1" value="IF-02 level" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=none;fontSize=12;fontColor=#4976A1;">
+          <mxGeometry as="geometry" x="463.5" y="327.0" width="73" height="20"/>
+        </mxCell>
+        <mxCell id="level2" value="" edge="1" parent="1" source="tank" target="hh" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#397A60;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.7905;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="760" y="337"/>
+              <mxPoint x="895" y="337"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_level2" value="IF-03 HH level" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=none;fontSize=12;fontColor=#397A60;">
+          <mxGeometry as="geometry" x="787.5" y="327.0" width="95" height="20"/>
+        </mxCell>
+        <mxCell id="level3" value="" edge="1" parent="1" source="lt" target="ctrl" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#4976A1;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="label_level3" value="Level signal" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=none;fontSize=12;fontColor=#4976A1;">
+          <mxGeometry as="geometry" x="408.5" y="506.0" width="81" height="20"/>
+        </mxCell>
+        <mxCell id="level4" value="" edge="1" parent="1" source="hh" target="logic" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#397A60;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="label_level4" value="HH signal" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=none;fontSize=12;fontColor=#397A60;">
+          <mxGeometry as="geometry" x="915.0" y="506.0" width="68" height="20"/>
+        </mxCell>
+        <mxCell id="routine" value="" edge="1" parent="1" source="ctrl" target="act" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#4976A1;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.46;exitPerimeter=1;entryX=0.1667;entryY=1;entryPerimeter=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="165" y="565"/>
+              <mxPoint x="165" y="325"/>
+              <mxPoint x="255" y="325"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_routine" value="Routine commands" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=none;fontSize=12;fontColor=#4976A1;">
+          <mxGeometry as="geometry" x="102.0" y="350.0" width="126" height="20"/>
+        </mxCell>
+        <mxCell id="safety" value="" edge="1" parent="1" source="logic" target="act" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#397A60;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.32;exitPerimeter=1;entryX=0.875;entryY=1;entryPerimeter=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="650" y="558"/>
+              <mxPoint x="650" y="360"/>
+              <mxPoint x="425" y="360"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_safety" value="IF-04 stop / close" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=none;fontSize=12;fontColor=#397A60;">
+          <mxGeometry as="geometry" x="463.5" y="350.0" width="113" height="20"/>
+        </mxCell>
+        <mxCell id="feedback" value="" edge="1" parent="1" source="act" target="logic" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#397A60;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;dashed=1;exitX=0.5625;exitY=1;exitPerimeter=1;entryX=0;entryY=0.8;entryPerimeter=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="350" y="374"/>
+              <mxPoint x="610" y="374"/>
+              <mxPoint x="610" y="582"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_feedback" value="State feedback" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=none;fontSize=12;fontColor=#397A60;">
+          <mxGeometry as="geometry" x="449.5" y="364.0" width="101" height="20"/>
+        </mxCell>
+        <mxCell id="operator1" value="" edge="1" parent="1" source="operator" target="ctrl" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#4976A1;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;dashed=1;startArrow=block;startFill=1;exitX=0.3623;exitY=0;exitPerimeter=1;entryX=0.394;entryY=1;entryPerimeter=1;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="label_operator1" value="IF-05 routine / status" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=none;fontSize=12;fontColor=#4976A1;">
+          <mxGeometry as="geometry" x="282.5" y="662.0" width="135" height="20"/>
+        </mxCell>
+        <mxCell id="operator2" value="" edge="1" parent="1" source="operator" target="logic" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#397A60;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;dashed=1;startArrow=block;startFill=1;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0.1818;entryY=1;entryPerimeter=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="640" y="745"/>
+              <mxPoint x="640" y="670"/>
+              <mxPoint x="790" y="670"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_operator2" value="Reset / status" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=none;fontSize=12;fontColor=#397A60;">
+          <mxGeometry as="geometry" x="668.0" y="660.0" width="92" height="20"/>
+        </mxCell>
+        <mxCell id="energy1" value="" edge="1" parent="1" source="energy" target="bpcs" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#687B83;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;dashed=1;exitX=0;exitY=0.657;exitPerimeter=1;entryX=0.8659;entryY=1;entryPerimeter=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="700" y="756"/>
+              <mxPoint x="700" y="655"/>
+              <mxPoint x="535" y="655"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_energy1" value="IF-06 energy" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=none;fontSize=12;fontColor=#687B83;">
+          <mxGeometry as="geometry" x="573.0" y="645.0" width="86" height="20"/>
+        </mxCell>
+        <mxCell id="energy2" value="" edge="1" parent="1" source="energy" target="sis" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#687B83;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;dashed=1;exitX=0.5797;exitY=0;exitPerimeter=1;entryX=0.6341;entryY=1;entryPerimeter=1;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="legend" value="Process flow (gray) · BPCS (blue) · SIS (green) · Dashed: feedback, operator and energy interfaces.&lt;br&gt;SIS commands override routine commands. IF-06 includes final element energy. Separation and shutdown effectiveness are unverified." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=13;fontColor=#263F49;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="805" width="1260" height="82"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
